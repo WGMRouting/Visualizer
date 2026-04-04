@@ -1,11 +1,47 @@
-output.pdf
-plots_20251112_113121_all_W_star_vs_Travel_W_star_travel.pdf
-plots_20251112_113121_pareto_W_star_vs_Travel_pareto_W_star_travel.pdf
-plots_20251112_113808_all_W_star_vs_Opcost_all_W_star_ops_cost.pdf
-plots_20251112_113808_global_W_star_vs_Opcost_global_W_star_ops_cost.pdf
-plots_20251112_113808_pareto_W_star_vs_Opcost_pareto_W_star_ops_cost.pdf
-plots_20251112_113808_global_W_star_vs_Travel_global_pareto_W_star_travel.pdf
-test.pdf
-# Python cache files
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and output
+*.log
+*.txt
+!README.txt
+
+# PDFs and images (output files)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.tiff
+
+# Snapshots (Local_version_controller output)
+_code_snapshots/
+
+# Misc
+*.bak
+*.tmp
